@@ -181,7 +181,7 @@ function App({ onLogout }) {
                   src={car.image_url}
                   style={{ width: "100%", height: "200px", objectFit: "cover", filter: isCardSold ? "grayscale(80%)" : "none" }}
                   alt="Listing"
-                  onError={(e) => { e.target.src = "https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?q=80&w=800"; }}
+                  onError={(e) => { e.target.src = "https://search.brave.com/images?q=Image&context=W3sic3JjIjoiaHR0cHM6Ly91cGxvYWQud2lraW1lZGlhLm9yZy93aWtpcGVkaWEvY29tbW9ucy90aHVtYi9iL2I2L0ltYWdlX2NyZWF0ZWRfd2l0aF9hX21vYmlsZV9waG9uZS5wbmcvMTI4MHB4LUltYWdlX2NyZWF0ZWRfd2l0aF9hX21vYmlsZV9waG9uZS5wbmciLCJ0ZXh0IjoiSW1hZ2UgLSBXaWtpcGVkaWEiLCJwYWdlX3VybCI6Imh0dHBzOi8vZW4ud2lraXBlZGlhLm9yZy93aWtpL0ltYWdlIn1d&sig=9c89bbd59ebeee76abf2ae0cbc23f5b6aa6af37a4a481713be0da7cbdd6a74a7&nonce=a19c42b0e6159a4b97f6093a3487a1ff&source=infoboxImg"; }}
                 />
                 {/* 🟢 NEW: Small timer badge on the card image */}
                 <div style={{position: 'absolute', top: 12, right: 12, background: isCardSold ? 'rgba(0,0,0,0.8)' : '#e31b23', padding: '6px 12px', borderRadius: '8px', fontSize: '12px', fontWeight: 'bold'}}>
